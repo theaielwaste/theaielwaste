@@ -26,29 +26,29 @@ These days I tinker with a Synology DS218+ at home, Neovim, and AI tools. I live
 
 Things I got tired of doing by hand.
 
-### [dont-do-it-for-me](https://github.com/theaielwaste/dont-do-it-for-me)
+### [<img src="assets/dont-do-it-for-me.svg" alt="" height="24" width="24" align="absmiddle">&nbsp;dont-do-it-for-me](https://github.com/theaielwaste/dont-do-it-for-me)
 
 Turn any chatbot into a Neovim and git tutor that teaches you instead of doing it for you.
 
 [Repo](https://github.com/theaielwaste/dont-do-it-for-me) · [ddifm.io](https://ddifm.io) · [Project page](https://theaielwaste.io/projects/dont-do-it-for-me/)
 
-### [homelab](https://github.com/theaielwaste/homelab)
+### [<img src="assets/homelab.svg" alt="" height="24" width="24" align="absmiddle">&nbsp;homelab](https://github.com/theaielwaste/homelab)
 
 Docker stack on a Synology DS218+.
 
 One Container Manager project, arr-compose. Watchtower updates the containers I label. The names I want public go out through a Cloudflare Tunnel, so the router doesn't forward ports.
 
-### [theaielwaste.io](https://github.com/theaielwaste/theaielwaste.io)
+### [<img src="assets/theaielwaste.svg" alt="" height="24" width="24" align="absmiddle">&nbsp;theaielwaste.io](https://github.com/theaielwaste/theaielwaste.io)
 
 My site and blog. Astro writes the pages, and a git push deploys them on Cloudflare Workers.
 
 [theaielwaste.io](https://theaielwaste.io)
 
-### [kickstart.nvim](https://github.com/theaielwaste/kickstart.nvim)
+### [<img src="assets/kickstart-nvim.svg" alt="" height="24" width="24" align="absmiddle">&nbsp;kickstart.nvim](https://github.com/theaielwaste/kickstart.nvim)
 
 My fork of [kickstart.nvim](https://github.com/nvim-lua/kickstart.nvim). It's the config I started from while learning Neovim on Ubuntu under WSL.
 
-### [dotfiles](https://github.com/theaielwaste/dotfiles)
+### [<img src="assets/dotfiles.svg" alt="" height="24" width="24" align="absmiddle">&nbsp;dotfiles](https://github.com/theaielwaste/dotfiles)
 
 Prezto, ranger, and the macOS and Arch setup I kept in git. The Neovim config I use now isn't in this repo yet.
 
