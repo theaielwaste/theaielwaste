@@ -1,1 +1,76 @@
-# theaielwaste
+<p align="center">
+  <img src="assets/header.png" width="840" alt="Andrew Bell, Marshalltown, Iowa">
+</p>
+
+<p align="center">I love to figure out how things work, then I automate the part I'd otherwise do twice.</p>
+
+<p align="center">
+  <a href="https://theaielwaste.io">theaielwaste.io</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/theaielwaste">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="https://theaielwaste.io/contact/">Contact</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/andjbell">LinkedIn</a>
+</p>
+
+## About
+
+I like getting the boring parts off my plate. If I'll do something twice, it goes in a script, a cron line, or a compose file. An alias counts.
+
+I have a CS degree from the University of Iowa. Before that I ran the bar at Redmond's Ale House in Chicago. Around 2007 I built a small PHP and HTML site to track party bookings and headcounts, programmed the register (the menu, the prices, and the add-ons), and started a birthday email list that grew to about 25,000 people by 2011. Those notes offered a free party during their birthday month, mail merge sent the invites, and that was the first automation I made that brought in business. None of the code survived.
+
+These days I tinker with a Synology DS218+ at home, Neovim, and AI tools. I live in Marshalltown, Iowa. I want a job where support and automation are the same role.
+
+## Featured projects
+
+Things I got tired of doing by hand.
+
+### [dont-do-it-for-me](https://github.com/theaielwaste/dont-do-it-for-me)
+
+Turn any chatbot into a Neovim and git tutor that teaches you instead of doing it for you.
+
+[Repo](https://github.com/theaielwaste/dont-do-it-for-me) · [ddifm.io](https://ddifm.io) · [Project page](https://theaielwaste.io/projects/dont-do-it-for-me/)
+
+### [homelab](https://github.com/theaielwaste/homelab)
+
+Docker stack on a Synology DS218+.
+
+One Container Manager project, arr-compose. Watchtower updates the containers I label. The names I want public go out through a Cloudflare Tunnel, so the router doesn't forward ports.
+
+### [theaielwaste.io](https://github.com/theaielwaste/theaielwaste.io)
+
+My site and blog. Astro writes the pages, and a git push deploys them on Cloudflare Workers.
+
+[theaielwaste.io](https://theaielwaste.io)
+
+### [kickstart.nvim](https://github.com/theaielwaste/kickstart.nvim)
+
+My fork of [kickstart.nvim](https://github.com/nvim-lua/kickstart.nvim). It's the config I started from while learning Neovim on Ubuntu under WSL.
+
+### [dotfiles](https://github.com/theaielwaste/dotfiles)
+
+Prezto, ranger, and the macOS and Arch setup I kept in git. The Neovim config I use now isn't in this repo yet.
+
+## Latest posts
+
+From the [blog](https://theaielwaste.io/blog/). This list is filled from the [RSS feed](https://theaielwaste.io/rss.xml).
+
+<!-- BLOG-POST-LIST:START -->
+- Dec 4, 2026 · [A logo, a newsletter, and a new shape](https://theaielwaste.io/blog/a-logo-a-newsletter-and-a-new-shape/)
+- Dec 2, 2026 · [What is ciw?](https://theaielwaste.io/blog/what-is-ciw/)
+- Nov 29, 2026 · [What mode am I in?](https://theaielwaste.io/blog/what-mode-am-i-in/)
+- Nov 24, 2026 · [You pressed the j key too soon](https://theaielwaste.io/blog/you-pressed-the-j-key-too-soon/)
+- Nov 18, 2026 · [I fixed my homelab with an AI assistant. Here's where I had to correct it.](https://theaielwaste.io/blog/i-fixed-my-homelab-with-an-ai-assistant/)
+
+<!-- BLOG-POST-LIST:END -->
+
+## Tools
+
+<img src="assets/tools.png" alt="Neovim, Git, Linux, Docker, Bash, PowerShell, Python, Cloudflare, and Astro">
+
+The longer list is on [uses](https://theaielwaste.io/uses/).
+
+## GitHub
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=theaielwaste&theme=dark&bg_color=161311&title_color=E07A52&text_color=F7F3EC&icon_color=E0A15A&border_color=3D322C" alt="GitHub stats for theaielwaste">
