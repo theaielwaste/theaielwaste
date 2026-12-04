@@ -18,7 +18,7 @@
 
 I like getting the boring parts off my plate. If I'll do something twice, it goes in a script, a cron line, or a compose file. An alias counts.
 
-I have a CS degree from the University of Iowa. Before that I ran the bar at Redmond's Ale House in Chicago. Around 2007 I built a small PHP and HTML site to track party bookings and headcounts, programmed the register (the menu, the prices, and the add-ons), and started a birthday email list that grew to about 25,000 people by 2011. Those notes offered a free party during their birthday month, mail merge sent the invites, and that was the first automation I made that brought in business. None of the code survived.
+I have a CS degree from the University of Iowa. From 2006 to 2012 I ran the bar at Redmond's Ale House in Chicago. Around 2007 I built a small PHP and HTML site to track party bookings and headcounts, programmed the register (the menu, the prices, and the add-ons), and started a birthday email list that grew to about 25,000 people by the time I left. Those notes offered a free party during their birthday month, mail merge sent the invites, and that was the first automation I made that brought in business. None of the code survived.
 
 These days I tinker with a Synology DS218+ at home, Neovim, and AI tools. I live in Marshalltown, Iowa. I want a job where support and automation are the same role.
 
