@@ -57,11 +57,11 @@ Prezto, ranger, and the macOS and Arch setup I kept in git. The Neovim config I 
 From the [blog](https://theaielwaste.io/blog/). This list is filled from the [RSS feed](https://theaielwaste.io/rss.xml).
 
 <!-- BLOG-POST-LIST:START -->
+- Dec 10, 2026 · [Editing root-owned files on Synology without breaking permissions &lpar;sudo -e&rpar;](https://theaielwaste.io/blog/sudo-e-on-synology/)
 - Dec 5, 2026 · [I still had to know what to ask for](https://theaielwaste.io/blog/i-still-had-to-know-what-to-ask-for/)
 - Dec 5, 2026 · [Why I put SilverBullet on the DS218+](https://theaielwaste.io/blog/why-i-put-silverbullet-on-the-ds218/)
 - Dec 4, 2026 · [A logo, a newsletter, and a new shape](https://theaielwaste.io/blog/a-logo-a-newsletter-and-a-new-shape/)
 - Dec 2, 2026 · [What is ciw?](https://theaielwaste.io/blog/what-is-ciw/)
-- Nov 29, 2026 · [What mode am I in?](https://theaielwaste.io/blog/what-mode-am-i-in/)
 
 <!-- BLOG-POST-LIST:END -->
 
