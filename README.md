@@ -32,6 +32,10 @@ Turn any chatbot into a Neovim and git tutor that teaches you instead of doing i
 
 [Repo](https://github.com/theaielwaste/dont-do-it-for-me) · [ddifm.io](https://ddifm.io) · [Project page](https://theaielwaste.io/projects/dont-do-it-for-me/)
 
+### [<img src="https://raw.githubusercontent.com/theaielwaste/Sidekick/main/src/Sidekick.Avalonia/Assets/ExaltedOrb.png" alt="" height="24" width="24" align="absmiddle">&nbsp;Sidekick for macOS](https://github.com/theaielwaste/Sidekick)
+
+I’m porting [Sidekick](https://github.com/Sidekick-Poe/Sidekick), a Path of Exile companion, to Apple Silicon Macs. I can launch the app and pick a league. Next up is testing the price check overlay in game.
+
 ### [<img src="assets/homelab.svg" alt="" height="24" width="24" align="absmiddle">&nbsp;homelab](https://github.com/theaielwaste/homelab)
 
 Docker stack on a Synology DS218+.
